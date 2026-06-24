@@ -1,0 +1,214 @@
+/* 
+ * The Gentleman Hair Salon - Premium Luxury Styles
+ * Black and Gold Theme (#0F0F0F, #1A1A1A, #D4AF37, #C9A227)
+ */
+
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700;800;900&family=Montserrat:wght@200;300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Space+Grotesk:wght@300;400;500;600;700&display=swap');
+
+/* Reset and Smooth scroll */
+html {
+  scroll-behavior: smooth;
+  background-color: #0F0F0F;
+  color: #FFFFFF;
+}
+
+body {
+  font-family: 'Montserrat', sans-serif;
+  overflow-x: hidden;
+}
+
+/* Luxury Font Headings */
+.font-serif-luxury {
+  font-family: 'Cinzel', serif;
+  letter-spacing: 0.05em;
+}
+
+.font-accent-serif {
+  font-family: 'Playfair Display', serif;
+}
+
+.font-mono-luxury {
+  font-family: 'Space Grotesk', sans-serif;
+}
+
+/* Gold Text Gradients & Colors */
+.text-gold-gradient {
+  background: linear-gradient(135deg, #FFF099 0%, #D4AF37 50%, #C9A227 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.text-gold-shimmer {
+  background: linear-gradient(to right, #C9A227 0%, #FFF099 25%, #D4AF37 50%, #FFF099 75%, #C9A227 100%);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  animation: shimmer 6s linear infinite;
+}
+
+/* Gold Borders & Gradients */
+.border-gold {
+  border-color: #D4AF37;
+}
+
+.bg-gold-gradient {
+  background: linear-gradient(135deg, #FFF099 0%, #D4AF37 50%, #C9A227 100%);
+}
+
+.bg-gold-dark-gradient {
+  background: linear-gradient(135deg, #1A1A1A 0%, #2A2312 100%);
+}
+
+/* Hover effects */
+.hover-gold-glow {
+  transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.hover-gold-glow:hover {
+  box-shadow: 0 0 25px rgba(212, 175, 55, 0.35);
+  border-color: #FFF099;
+  transform: translateY(-4px);
+}
+
+.btn-luxury {
+  position: relative;
+  overflow: hidden;
+  transition: all 0.4s ease;
+}
+
+.btn-luxury::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+  transition: all 0.6s ease;
+}
+
+.btn-luxury:hover::before {
+  left: 100%;
+}
+
+/* Divider Elements */
+.luxury-divider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 2rem 0;
+}
+
+.luxury-divider::before,
+.luxury-divider::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, #D4AF37, transparent);
+  max-width: 150px;
+}
+
+.luxury-divider-diamond {
+  width: 10px;
+  height: 10px;
+  background-color: #D4AF37;
+  transform: rotate(45deg);
+  margin: 0 1rem;
+  position: relative;
+}
+
+.luxury-divider-diamond::before,
+.luxury-divider-diamond::after {
+  content: '';
+  position: absolute;
+  width: 6px;
+  height: 6px;
+  background-color: rgba(212, 175, 55, 0.5);
+  top: 2px;
+}
+
+.luxury-divider-diamond::before {
+  left: -12px;
+}
+
+.luxury-divider-diamond::after {
+  right: -12px;
+}
+
+/* Animations */
+@keyframes shimmer {
+  0% { background-position: 0% center; }
+  100% { background-position: 200% center; }
+}
+
+@keyframes pulse-gold {
+  0%, 100% { box-shadow: 0 0 15px rgba(212, 175, 55, 0.15); }
+  50% { box-shadow: 0 0 30px rgba(212, 175, 55, 0.4); }
+}
+
+.pulse-gold-glow {
+  animation: pulse-gold 3s infinite ease-in-out;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0F0F0F;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #222222;
+  border-radius: 4px;
+  border: 1px solid #333333;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #D4AF37;
+}
+
+/* Custom styles for tabs */
+.tab-active {
+  background-color: #D4AF37;
+  color: #0F0F0F;
+  border-color: #D4AF37;
+}
+
+/* Noise overlay for high-end texturing */
+.noise-bg {
+  position: relative;
+}
+
+.noise-bg::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0.02;
+  pointer-events: none;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+  z-index: 1;
+}
+
+/* Double gold borders */
+.double-border-gold {
+  position: relative;
+  border: 1px solid #D4AF37;
+}
+
+.double-border-gold::after {
+  content: '';
+  position: absolute;
+  top: 4px;
+  left: 4px;
+  right: 4px;
+  bottom: 4px;
+  border: 1px solid rgba(212, 175, 55, 0.3);
+  pointer-events: none;
+}

@@ -1,0 +1,6 @@
+{
+  "name": "The Gentleman Hair Salon",
+  "description": "Premium Men's Grooming Experience & Barber Lounge in Latifabad, Hyderabad",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
